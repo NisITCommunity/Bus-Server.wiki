@@ -2,4 +2,4 @@ Welcome to the Bus-Server wiki!
 
 Content:
 
-* TODO
+* [Hosting](https://github.com/NisITCommunity/Bus-Server/wiki/Hosting)
