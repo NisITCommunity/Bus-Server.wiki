@@ -1,5 +1,5 @@
-Welcome to the Bus-Server wiki!
+# Welcome to the Bus-Server wiki!
 
-Content:
+## Content:
 
 * [Hosting](https://github.com/NisITCommunity/Bus-Server/wiki/Hosting)
