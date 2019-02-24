@@ -33,10 +33,11 @@ This and other AWS combinations use [RDS](https://aws.amazon.com/rds/). In free 
 **Pros**: Pretty much similar pros to AWS Lambda, except cons. Same pricing, 400,000 GB-s per month + 1M executions
 
 **Cons**: Alternative to SAM (Azure Functions Toolkit) is in preview for most technologies which are not .Net Core. Much more service integrations are provided on AWS. 
-* AWS EC2 + RDS
-* Azure EC2 + SQL
-* Azure AKS + SQL
-* AWS ECS + RDS
+
+## AWS EC2 + RDS
+## Azure EC2 + SQL
+## AWS ECS + RDS
+## Azure AKS + SQL
 
 ## Alibaba
 
