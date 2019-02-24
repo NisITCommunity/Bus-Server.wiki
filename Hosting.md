@@ -23,7 +23,10 @@ Cons: 10k is not a lot and we're pretty tied to one solution.
 
 ## [AWS Lambda](https://aws.amazon.com/lambda/pricing/) + RDS
 
+Code:
 **Pros**: A lot of integration with AWS services. Free: 400,000 GB-s per month + 1M executions. Permanently free.
+
+Cons: Still underdeveloped tools, vendor lock-in, can't use most of the usual web frameworks like Spring, Flask...
 
 ### Data
 
