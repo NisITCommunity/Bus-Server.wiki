@@ -20,12 +20,15 @@ Free tier offers Postgres up to 10k rows.
 **Pros**: Free
 Cons: 10k is not a lot and we're pretty tied to one solution.
 
-### AWS Lambda
+## [AWS Lambda](https://aws.amazon.com/lambda/pricing/)
 
 **Pros**: A lot of integration with AWS services. Free: 400,000 GB-s per month + 1M executions
 
+### Data
 
-### Azure Functions
+This and other AWS combinations use [RDS](https://aws.amazon.com/rds/). In free tier we have
+
+## [Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-overview)
 
 **Pros**: Pretty much similar pros to AWS Lambda, except cons. Same pricing, 400,000 GB-s per month + 1M executions
 
@@ -35,6 +38,6 @@ Cons: 10k is not a lot and we're pretty tied to one solution.
 * Azure AKS + SQL
 * AWS ECS + RDS
 
-### Alibaba
+## Alibaba
 
 为什么不 :-)
