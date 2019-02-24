@@ -2,13 +2,39 @@
 
 Looking into free tiers only, no purpose paying money for something without too many performance requirements. 
 
-* Firebase
-* Heroku
-* AWS Lambda
-* Azure Functions
+## Firebase
+TODO
+
+## [Heroku](https://www.heroku.com/pricing)
+
+### Code
+
+**Pros:** PaaS service. Probably permanently free for our use case. We have 512MB RAM and 1 web and 1 worker dyno. The web dyno sleeps after 30 minutes of inactivity, this should be ok since we will probably have rare calls and we can tolerate some latency for the response. It's pretty simple to deploy new code, just pulls from git.
+
+**Cons**: We might lose flexibility down the road. Heroku does not offer much more for no or little money.
+
+### Data
+
+Free tier offers Postgres up to 10k rows.
+
+**Pros**: Free
+Cons: 10k is not a lot and we're pretty tied to one solution.
+
+### AWS Lambda
+
+**Pros**: A lot of integration with AWS services. Free: 400,000 GB-s per month + 1M executions
+
+
+### Azure Functions
+
+**Pros**: Pretty much similar pros to AWS Lambda, except cons. Same pricing, 400,000 GB-s per month + 1M executions
+
+**Cons**: Alternative to SAM (Azure Functions Toolkit) is in preview for most technologies which are not .Net Core. Much more service integrations are provided on AWS. 
 * AWS EC2 + RDS
 * Azure EC2 + SQL
 * Azure AKS + SQL
 * AWS ECS + RDS
 
-* Alibaba? 为什么不 :)
+### Alibaba
+
+为什么不 :-)
