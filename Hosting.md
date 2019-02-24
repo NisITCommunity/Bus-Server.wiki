@@ -22,11 +22,11 @@ Cons: 10k is not a lot and we're pretty tied to one solution.
 
 ## [AWS Lambda](https://aws.amazon.com/lambda/pricing/)
 
-**Pros**: A lot of integration with AWS services. Free: 400,000 GB-s per month + 1M executions
+**Pros**: A lot of integration with AWS services. Free: 400,000 GB-s per month + 1M executions. Permanently free.
 
 ### Data
 
-This and other AWS combinations use [RDS](https://aws.amazon.com/rds/). In free tier we have
+This and other AWS combinations use [RDS](https://aws.amazon.com/rds/). In free tier we have 20 GB of General Purpose Storage on db.t2.micro instance. **Free for 12 months**. 
 
 ## [Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-overview)
 
